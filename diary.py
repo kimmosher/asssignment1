@@ -1,13 +1,14 @@
 #===================
 #Task 1: Diary
 #===================
-
+import traceback
 try: 
-   diary_file = open ("diary.txt", "a",)
-   new_line = input ("What happended today? ")      
-   while new_line.strip() != "done for now":
-      diary_file.write(new_line + "\n") 
-      new_line = input("What else? ")
+   with open('./diary.txt', 'a') as diary_file:
+      new_line = input ("What happened today? ") 
+      diary_file.write(new_line + "\n")      
+      while new_line.strip() != "done for now":      
+         new_line = input("What else? ")
+         diary_file.write(new_line + "\n") 
 except Exception as e:
    trace_back = traceback.extract_tb(e.__traceback__)
    stack_trace = list()

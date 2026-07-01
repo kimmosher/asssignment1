@@ -1,4 +1,5 @@
 import csv
+import traceback
 
 #===========================
 # Task 2: Read a CSV File
@@ -80,7 +81,6 @@ def employee_dict(employee_row):
             employee_dict[employees["fields"][i]] = employee_row[i]
     return employee_dict
 
-employee_dict("last_name")
 #=============================================
 # Task 9: A dict of dicts, for all Employees
 #============================================
