@@ -58,7 +58,7 @@ def grade(*args):
         elif average_grade < 80 and average_grade >= 70:
             return "C"
         elif average_grade < 70 and average_grade >= 60:
-            return "C"
+            return "D"
         else:
             return "F"
     except: 
